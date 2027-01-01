@@ -7,7 +7,7 @@ const daysAway = document.getElementById("days-away");
 // ANIMATIONS
 
 const animations = {
-    idle: "gifs/ferret_sit.gif",
+    idle: "gifs/Ferret_sit.gif",
     feed: "gifs/ferret_drinking.gif",
     pet: "gifs/Ferret_cuddle.gif",
     brush: "gifs/ferret_brushing.gif",
